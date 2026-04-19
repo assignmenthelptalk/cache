@@ -1,0 +1,315 @@
+{
+  "meta": {
+    "siteTitle": "CACHE Assignment Help | Early Years & Childcare Support",
+    "siteDescription": "Professional CACHE assignment help for early years, childcare, and health and social care students. Portfolio evidence, observation records, reflective accounts. Trusted by 4,500+ students.",
+    "siteUrl": "https://cache-assignment-help.co.uk",
+    "faviconPath": "/favicon.ico",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+  },
+  "colors": {
+    "primary": "#1B4332",
+    "primaryDark": "#122B21",
+    "accent": "#10B981",
+    "accentDark": "#059669",
+    "accentLight": "#D1FAE5",
+    "gold": "#F59E0B",
+    "goldDark": "#D97706",
+    "textBase": "#1A1A2E",
+    "textMuted": "#6B7280",
+    "bgWhite": "#FFFFFF",
+    "bgLight": "#F3F4F6",
+    "bgDark": "#1B4332",
+    "borderLight": "#E5E7EB",
+    "starColor": "#F59E0B",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "fontFamily": "'Inter', sans-serif"
+  },
+  "header": {
+    "logoText": "CACHE Help",
+    "logoHref": "/",
+    "navLinks": [
+      { "label": "Services", "href": "#services" },
+      { "label": "About", "href": "#about" },
+      { "label": "How It Works", "href": "#how-it-works" },
+      { "label": "FAQ", "href": "#faq" }
+    ],
+    "ctaButton": {
+      "label": "Get Help Now",
+      "href": "#contact"
+    }
+  },
+  "hero": {
+    "headingLine1": "Expert",
+    "headingHighlight": "CACHE Assignment Help",
+    "headingLine3": "For Childcare Students",
+    "subtext": "Struggling with CACHE portfolio evidence, observation records, or reflective accounts? Our specialists deliver EYFS-aligned, criterion-referenced work that meets NCFE CACHE standards.",
+    "primaryCta": {
+      "label": "Get Your Assignment Done",
+      "href": "#contact"
+    },
+    "secondaryCta": {
+      "label": "See how it works",
+      "href": "#how-it-works"
+    },
+    "badges": [
+      { "icon": "✓", "text": "100% Plagiarism Free" },
+      { "icon": "✓", "text": "On-Time Delivery" },
+      { "icon": "✓", "text": "Expert CACHE Writers" },
+      { "icon": "✓", "text": "Free Revisions" },
+      { "icon": "✓", "text": "Confidential & Secure" }
+    ]
+  },
+  "stats": [
+    { "icon": "🎓", "value": "4,500+", "label": "Portfolios Completed" },
+    { "icon": "⭐", "value": "4.9/5",  "label": "Average Rating" },
+    { "icon": "📅", "value": "96%",    "label": "Pass Rate" },
+    { "icon": "🏆", "value": "10+",    "label": "Years Experience" }
+  ],
+  "about": {
+    "sectionId": "about",
+    "heading": "Why Students Trust Our CACHE Assignment Help",
+    "paragraphs": [
+      "We specialise exclusively in NCFE CACHE qualifications, with a dedicated team of writers who have direct experience with CACHE units, portfolio assessment criteria, and the EYFS framework requirements at every level.",
+      "From Level 2 Child Development and Care through to Level 5 Leadership in Early Years, our writers understand how CACHE grading works in practice — learning outcome mapping, portfolio evidence standards, and the difference between formative observation tasks and summative reflective accounts."
+    ],
+    "highlights": [
+      "CACHE-specialist writers",
+      "Unit-by-unit learning outcome alignment",
+      "Harvard referencing as standard",
+      "Turnitin originality report included"
+    ],
+    "imagePlaceholderAlt": "CACHE Assignment Help illustration"
+  },
+  "qualifications": {
+    "sectionId": "services",
+    "heading": "CACHE Qualifications We Cover",
+    "subheading": "Expert support across all CACHE qualification pathways — Level 2 to Level 5.",
+    "cards": [
+      {
+        "icon": "🎓",
+        "title": "CACHE Assignment Help",
+        "description": "Expert guidance for all NCFE CACHE qualifications — Level 2 to Level 5. Criterion-referenced writing, learning outcome mapping, and Harvard referencing support across all childcare and health subjects.",
+        "href": "/cache-assignment-help/"
+      },
+      {
+        "icon": "📗",
+        "title": "CACHE Level 3 Early Years Assignment Help",
+        "description": "Level 3 Diploma in Early Years Education and Care (EYE) unit assignment help. EYFS-aligned writing, observation record support, and Pass/Merit/Distinction grading strategies for the EYE qualification.",
+        "href": "/cache-level-3-early-years-assignment-help/"
+      },
+      {
+        "icon": "📗",
+        "title": "CACHE Level 3 Health and Social Care Assignment Help",
+        "description": "Support for CACHE Level 3 Health and Social Care qualifications — written assignments, case studies, reflective accounts, and portfolio evidence aligned to NCFE CACHE assessment criteria.",
+        "href": "/cache-level-3-health-and-social-care-assignment-help/"
+      },
+      {
+        "icon": "📘",
+        "title": "CACHE Level 2 Assignment Help",
+        "description": "Foundation-level support for CACHE Level 2 Award, Certificate, and Diploma in Child Development and Care, and Level 2 Health and Social Care — written evidence, observation records, and unit assignments.",
+        "href": "/cache-level-2-assignment-help/"
+      },
+      {
+        "icon": "💻",
+        "title": "CACHE Observation Record Writing Help",
+        "description": "Specialist support for all CACHE observation record types — narrative, time sampling, event sampling, and sociogram. EYFS-referenced, confidentiality-compliant, and assessor-ready.",
+        "href": "/cache-observation-record-writing-help/"
+      }
+    ]
+  },
+  "features": {
+    "heading": "What's Included in Every Order",
+    "cards": [
+      {
+        "icon": "📝",
+        "title": "Custom Written Content",
+        "description": "Every piece is written from scratch to your brief, unit learning outcomes, and word count."
+      },
+      {
+        "icon": "🔍",
+        "title": "Plagiarism Report",
+        "description": "Turnitin originality report included with every submission."
+      },
+      {
+        "icon": "📚",
+        "title": "Full Harvard Referencing",
+        "description": "Properly formatted reference list and in-text citations per NCFE CACHE requirements."
+      },
+      {
+        "icon": "✏️",
+        "title": "Unlimited Revisions",
+        "description": "Not satisfied? We revise until the work meets your expectations."
+      },
+      {
+        "icon": "🔒",
+        "title": "Strict Confidentiality",
+        "description": "Your identity and order details are never shared with third parties."
+      },
+      {
+        "icon": "⚡",
+        "title": "Express Delivery",
+        "description": "Need it fast? We offer 24-hour turnaround for urgent assignments."
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "heading": "Why Choose Us Over Others",
+    "items": [
+      {
+        "icon": "🎯",
+        "title": "CACHE Specialists",
+        "description": "Unlike generic services, we focus solely on NCFE CACHE and vocational childcare qualifications."
+      },
+      {
+        "icon": "👨‍🏫",
+        "title": "Qualified Writers",
+        "description": "All writers hold CACHE Level 3+ or equivalent early years and childcare credentials in their subject area."
+      },
+      {
+        "icon": "💬",
+        "title": "Direct Communication",
+        "description": "Message your writer directly via our platform throughout the project."
+      },
+      {
+        "icon": "💰",
+        "title": "Transparent Pricing",
+        "description": "Fixed prices published upfront. No hidden fees, ever."
+      }
+    ]
+  },
+  "testimonials": {
+    "heading": "What Our Students Say",
+    "items": [
+      {
+        "stars": 5,
+        "quote": "Got a Distinction on my CACHE Level 3 Early Years unit thanks to the perfectly structured portfolio evidence and detailed learning outcome mapping. Absolutely worth every penny.",
+        "name": "Emma R.",
+        "course": "CACHE Level 3 Early Years Education and Care"
+      },
+      {
+        "stars": 5,
+        "quote": "Submitted my CACHE Level 2 Child Development assignment two days early and my assessor praised the depth of the observation records. The writer clearly understood NCFE CACHE criteria.",
+        "name": "James K.",
+        "course": "CACHE Level 2 Child Development and Care"
+      },
+      {
+        "stars": 5,
+        "quote": "The Health and Social Care reflective account support was exceptional. Well-structured, EYFS-referenced, and required zero revisions. Highly recommend for any CACHE student.",
+        "name": "Priya T.",
+        "course": "CACHE Level 3 Health and Social Care"
+      }
+    ]
+  },
+  "howItWorks": {
+    "sectionId": "how-it-works",
+    "heading": "How It Works",
+    "subheading": "Four simple steps from brief to brilliant assignment.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Submit Your Brief",
+        "description": "Share your unit details, word count, deadline, and any guidance from your tutor."
+      },
+      {
+        "number": "02",
+        "title": "Get Matched",
+        "description": "We assign your order to a specialist CACHE writer within 30 minutes."
+      },
+      {
+        "number": "03",
+        "title": "Track Progress",
+        "description": "Monitor your assignment in real-time and message your writer directly."
+      },
+      {
+        "number": "04",
+        "title": "Download & Submit",
+        "description": "Receive your completed, plagiarism-checked assignment before your deadline."
+      }
+    ]
+  },
+  "faq": {
+    "sectionId": "faq",
+    "heading": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Is this service specific to CACHE qualifications?",
+        "answer": "Yes. We specialise exclusively in NCFE CACHE qualifications. Our writers are selected for their specific knowledge of CACHE units, marking criteria, and grade descriptors — not generic academic writing."
+      },
+      {
+        "question": "Will my assignment be plagiarism free?",
+        "answer": "Every assignment is written from scratch and run through Turnitin before delivery. You receive a copy of the originality report alongside your completed work."
+      },
+      {
+        "question": "How quickly can you complete my assignment?",
+        "answer": "Standard turnaround is 5–7 days. For urgent orders we offer 24-hour and 48-hour expedited delivery at an additional cost. Contact us to confirm availability for your deadline."
+      },
+      {
+        "question": "What if I'm not happy with the work?",
+        "answer": "We offer unlimited free revisions within 14 days of delivery. If we cannot meet your requirements after multiple revisions, we offer a full refund — no questions asked."
+      },
+      {
+        "question": "Is my information kept confidential?",
+        "answer": "Absolutely. We never share your personal information or order details with any third party. Payments are processed through secure, encrypted channels and no identifying information is stored unnecessarily."
+      },
+      {
+        "question": "What is portfolio evidence in CACHE assignments?",
+        "answer": "CACHE portfolio evidence includes observation records, reflective accounts, case studies, personal statements, and child study documentation. Evidence must align to the relevant EYFS framework standards and CACHE assessment criteria for your specific unit."
+      },
+      {
+        "question": "How are CACHE observation records assessed?",
+        "answer": "CACHE observation records are assessed for accuracy of developmental observation, appropriate framework referencing (EYFS, EYPM), child confidentiality compliance, and the quality of the evaluative commentary. Our CACHE specialists ensure your observations meet all assessment requirements."
+      },
+      {
+        "question": "Which CACHE levels and qualifications do you support?",
+        "answer": "We support Level 2 to Level 5 across all NCFE CACHE qualification pathways including Early Years Education and Care, Health and Social Care, and support for specialist units like Observation Records and Reflective Accounts."
+      }
+    ]
+  },
+  "mission": {
+    "heading": "Our Mission",
+    "text": "To support every childcare and early years student through the challenges of CACHE qualification — delivering clear, EYFS-aligned, portfolio-ready assignment guidance."
+  },
+  "finalCta": {
+    "heading": "Ready to Complete Your CACHE Assignment?",
+    "subtext": "Join 4,500+ CACHE students who've successfully submitted their portfolios and assignments with our expert support. Get started in under 2 minutes.",
+    "button": {
+      "label": "Start Your Order Today",
+      "href": "#contact"
+    }
+  },
+  "footer": {
+    "logoText": "CACHE Help",
+    "description": "The UK's specialist in CACHE early years and childcare assignment support. Helping students reach Merit and Distinction since 2015.",
+    "columns": [
+      {
+        "heading": "Quick Links",
+        "links": [
+          { "label": "Services",     "href": "#services" },
+          { "label": "About Us",     "href": "#about" },
+          { "label": "How It Works", "href": "#how-it-works" },
+          { "label": "FAQ",          "href": "#faq" }
+        ]
+      },
+      {
+        "heading": "CACHE Qualifications",
+        "links": [
+          { "label": "CACHE Assignment Help",                        "href": "/cache-assignment-help/" },
+          { "label": "CACHE Level 3 Early Years Assignment Help",    "href": "/cache-level-3-early-years-assignment-help/" },
+          { "label": "CACHE Level 3 Health & Social Care Help",     "href": "/cache-level-3-health-and-social-care-assignment-help/" },
+          { "label": "CACHE Level 2 Assignment Help",               "href": "/cache-level-2-assignment-help/" },
+          { "label": "CACHE Observation Record Writing Help",       "href": "/cache-observation-record-writing-help/" }
+        ]
+      },
+      {
+        "heading": "Contact",
+        "links": [
+          { "label": "support@cache-help.co.uk", "href": "mailto:support@cache-help.co.uk" },
+          { "label": "WhatsApp Us",               "href": "https://wa.me/447700900000" }
+        ]
+      }
+    ],
+    "copyright": "© 2026 CACHE Assignment Help. All rights reserved."
+  }
+}
